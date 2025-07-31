@@ -1,0 +1,29 @@
+|                                                    | 0                    |
+|:---------------------------------------------------|:---------------------|
+| coke_can/matching_avg                              | 0.16                 |
+| coke_can/variant_avg                               | 0.5155555555555554   |
+| coke_can/matching/horizontal                       | 0.26                 |
+| coke_can/matching/vertical                         | 0.02                 |
+| coke_can/matching/standing                         | 0.19999999999999998  |
+| coke_can/variant/horizontal                        | 0.64                 |
+| coke_can/variant/vertical                          | 0.21333333333333332  |
+| coke_can/variant/standing                          | 0.6933333333333332   |
+| move_near/variant                                  | 0.47500000000000003  |
+| move_near/matching                                 | 0.5166666666666666   |
+| drawer/matching_avg                                | 0.33796296296296297  |
+| drawer/variant_avg                                 | 0.1693121693121693   |
+| drawer/matching/open                               | 0.19444444444444445  |
+| drawer/matching/close                              | 0.48148148148148145  |
+| drawer/variant/open                                | 0.13756613756613756  |
+| drawer/variant/close                               | 0.20105820105820102  |
+| put_spoon_on_tablecloth/matching_partial           | 0.08333333333333333  |
+| put_spoon_on_tablecloth/matching_entire            | 0.0                  |
+| put_carrot_on_plate/matching_partial               | 0.125                |
+| put_carrot_on_plate/matching_entire                | 0.0                  |
+| stack_green_block_on_yellow_block/matching_partial | 0.08333333333333333  |
+| stack_green_block_on_yellow_block/matching_entire  | 0.0                  |
+| put_eggplant_in_basket/matching_partial            | 0.08333333333333333  |
+| put_eggplant_in_basket/matching_entire             | 0.0                  |
+| apple_in_drawer/matching_avg                       | 0.0                  |
+| apple_in_drawer/variant_avg                        | 0.005291005291005291 |
+| ckpt_name                                          | open-vla-7b          |

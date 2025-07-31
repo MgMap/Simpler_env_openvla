@@ -4,6 +4,12 @@ Evaluate a model on ManiSkill2 environment.
 
 import os
 
+# Add these environment variables at the top
+os.environ["SAPIEN_RENDERER"] = "client"  # or "server"
+os.environ["DISPLAY"] = ":0"  # Make sure display is set
+os.environ["CUDA_VISIBLE_DEVICES"] = "0"  # Use specific GPU
+os.environ["XLA_PYTHON_CLIENT_PREALLOCATE"] = "false"
+
 import numpy as np
 from transforms3d.euler import quat2euler
 
@@ -109,7 +115,7 @@ def run_maniskill2_eval_single_episode(
     # Step the environment
     while not (predicted_terminated or truncated):
         # step the model; "raw_action" is raw model action output; "action" is the processed action to be sent into maniskill env
-        raw_action, action = model.step(image, task_description)
+        raw_action, action = model.step(image, task_description, eef_pos=obs["agent"]["eef_pos"])
         predicted_actions.append(raw_action)
         predicted_terminated = bool(action["terminate_episode"][0] > 0)
         if predicted_terminated:

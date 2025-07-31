@@ -27,3 +27,15 @@ dist/
 .vscode
 
 imgui.ini
+
+# Video files
+*.mp4
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg

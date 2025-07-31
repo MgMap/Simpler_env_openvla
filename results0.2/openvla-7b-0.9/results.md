@@ -1,0 +1,29 @@
+|                                                    | 0           |
+|:---------------------------------------------------|:------------|
+| coke_can/matching_avg                              | nan         |
+| coke_can/variant_avg                               | nan         |
+| coke_can/matching/horizontal                       | nan         |
+| coke_can/matching/vertical                         | nan         |
+| coke_can/matching/standing                         | nan         |
+| coke_can/variant/horizontal                        | nan         |
+| coke_can/variant/vertical                          | nan         |
+| coke_can/variant/standing                          | nan         |
+| move_near/variant                                  | nan         |
+| move_near/matching                                 | nan         |
+| drawer/matching_avg                                | nan         |
+| drawer/variant_avg                                 | nan         |
+| drawer/matching/open                               | nan         |
+| drawer/matching/close                              | nan         |
+| drawer/variant/open                                | nan         |
+| drawer/variant/close                               | nan         |
+| put_spoon_on_tablecloth/matching_partial           | nan         |
+| put_spoon_on_tablecloth/matching_entire            | nan         |
+| put_carrot_on_plate/matching_partial               | nan         |
+| put_carrot_on_plate/matching_entire                | nan         |
+| stack_green_block_on_yellow_block/matching_partial | nan         |
+| stack_green_block_on_yellow_block/matching_entire  | nan         |
+| put_eggplant_in_basket/matching_partial            | nan         |
+| put_eggplant_in_basket/matching_entire             | nan         |
+| apple_in_drawer/matching_avg                       | nan         |
+| apple_in_drawer/variant_avg                        | nan         |
+| ckpt_name                                          | open-vla-7b |
